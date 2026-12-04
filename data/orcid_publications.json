@@ -2,10 +2,36 @@
   "orcid_id": "0000-0002-7765-5182",
   "record_url": "https://orcid.org/0000-0002-7765-5182",
   "works_api_url": "https://pub.orcid.org/v3.0/0000-0002-7765-5182/works",
-  "generated_at": "2026-12-03T11:46:35Z",
-  "generated_at_display": "December 03, 2026 at 11:46 UTC",
+  "generated_at": "2026-12-04T18:09:32Z",
+  "generated_at_display": "December 04, 2026 at 18:09 UTC",
   "works_count": 485,
   "latest": [
+    {
+      "put_code": 233346069,
+      "title": "Declining environmental predictability erodes reproduction in a tropical seabird",
+      "authors": [
+        "Santiago Ortega",
+        "Cristina Rodríguez",
+        "Ayumi Mizuno",
+        "Laura Arroyo",
+        "Hugh Drummond",
+        "Shinichi Nakagawa"
+      ],
+      "authors_display": "Santiago Ortega, Cristina Rodríguez, Ayumi Mizuno, Laura Arroyo, Hugh Drummond, Shinichi Nakagawa",
+      "journal_title": "Nature Climate Change",
+      "type": "journal-article",
+      "type_display": "Journal Article",
+      "publication_year": "2026",
+      "publication_month": "12",
+      "publication_day": "00",
+      "publication_date_display": "December 2026",
+      "publication_date_iso": "2026-12-00",
+      "doi": "10.1038/s41558-026-02795-7",
+      "doi_url": "https://doi.org/10.1038/s41558-026-02795-7",
+      "best_url": "https://doi.org/10.1038/s41558-026-02795-7",
+      "source_name": "Crossref",
+      "orcid_work_url": "https://orcid.org/0000-0002-7765-5182/work/233346069"
+    },
     {
       "put_code": 228147340,
       "title": "Statistical fragility in the meta-analytic evidence base of animal cognition: a meta-meta-analytic reappraisal",
@@ -58,32 +84,6 @@
       "best_url": "https://doi.org/10.1242/bio.062879",
       "source_name": "Crossref",
       "orcid_work_url": "https://orcid.org/0000-0002-7765-5182/work/232312044"
-    },
-    {
-      "put_code": 233346069,
-      "title": "Declining environmental predictability erodes reproduction in a tropical seabird",
-      "authors": [
-        "Santiago Ortega",
-        "Cristina Rodríguez",
-        "Ayumi Mizuno",
-        "Laura Arroyo",
-        "Hugh Drummond",
-        "Shinichi Nakagawa"
-      ],
-      "authors_display": "Santiago Ortega, Cristina Rodríguez, Ayumi Mizuno, Laura Arroyo, Hugh Drummond, Shinichi Nakagawa",
-      "journal_title": "Nature Climate Change",
-      "type": "journal-article",
-      "type_display": "Journal Article",
-      "publication_year": "2026",
-      "publication_month": "11",
-      "publication_day": "13",
-      "publication_date_display": "November 13, 2026",
-      "publication_date_iso": "2026-11-13",
-      "doi": "10.1038/s41558-026-02795-7",
-      "doi_url": "https://doi.org/10.1038/s41558-026-02795-7",
-      "best_url": "https://doi.org/10.1038/s41558-026-02795-7",
-      "source_name": "Crossref",
-      "orcid_work_url": "https://orcid.org/0000-0002-7765-5182/work/233346069"
     },
     {
       "put_code": 233297705,
@@ -167,6 +167,32 @@
       "count": 46,
       "items": [
         {
+          "put_code": 233346069,
+          "title": "Declining environmental predictability erodes reproduction in a tropical seabird",
+          "authors": [
+            "Santiago Ortega",
+            "Cristina Rodríguez",
+            "Ayumi Mizuno",
+            "Laura Arroyo",
+            "Hugh Drummond",
+            "Shinichi Nakagawa"
+          ],
+          "authors_display": "Santiago Ortega, Cristina Rodríguez, Ayumi Mizuno, Laura Arroyo, Hugh Drummond, Shinichi Nakagawa",
+          "journal_title": "Nature Climate Change",
+          "type": "journal-article",
+          "type_display": "Journal Article",
+          "publication_year": "2026",
+          "publication_month": "12",
+          "publication_day": "00",
+          "publication_date_display": "December 2026",
+          "publication_date_iso": "2026-12-00",
+          "doi": "10.1038/s41558-026-02795-7",
+          "doi_url": "https://doi.org/10.1038/s41558-026-02795-7",
+          "best_url": "https://doi.org/10.1038/s41558-026-02795-7",
+          "source_name": "Crossref",
+          "orcid_work_url": "https://orcid.org/0000-0002-7765-5182/work/233346069"
+        },
+        {
           "put_code": 228147340,
           "title": "Statistical fragility in the meta-analytic evidence base of animal cognition: a meta-meta-analytic reappraisal",
           "authors": [
@@ -218,32 +244,6 @@
           "best_url": "https://doi.org/10.1242/bio.062879",
           "source_name": "Crossref",
           "orcid_work_url": "https://orcid.org/0000-0002-7765-5182/work/232312044"
-        },
-        {
-          "put_code": 233346069,
-          "title": "Declining environmental predictability erodes reproduction in a tropical seabird",
-          "authors": [
-            "Santiago Ortega",
-            "Cristina Rodríguez",
-            "Ayumi Mizuno",
-            "Laura Arroyo",
-            "Hugh Drummond",
-            "Shinichi Nakagawa"
-          ],
-          "authors_display": "Santiago Ortega, Cristina Rodríguez, Ayumi Mizuno, Laura Arroyo, Hugh Drummond, Shinichi Nakagawa",
-          "journal_title": "Nature Climate Change",
-          "type": "journal-article",
-          "type_display": "Journal Article",
-          "publication_year": "2026",
-          "publication_month": "11",
-          "publication_day": "13",
-          "publication_date_display": "November 13, 2026",
-          "publication_date_iso": "2026-11-13",
-          "doi": "10.1038/s41558-026-02795-7",
-          "doi_url": "https://doi.org/10.1038/s41558-026-02795-7",
-          "best_url": "https://doi.org/10.1038/s41558-026-02795-7",
-          "source_name": "Crossref",
-          "orcid_work_url": "https://orcid.org/0000-0002-7765-5182/work/233346069"
         },
         {
           "put_code": 233297705,
