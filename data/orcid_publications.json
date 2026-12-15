@@ -2,10 +2,39 @@
   "orcid_id": "0000-0002-7765-5182",
   "record_url": "https://orcid.org/0000-0002-7765-5182",
   "works_api_url": "https://pub.orcid.org/v3.0/0000-0002-7765-5182/works",
-  "generated_at": "2026-12-14T01:08:00Z",
-  "generated_at_display": "December 14, 2026 at 01:08 UTC",
-  "works_count": 485,
+  "generated_at": "2026-12-15T06:50:00Z",
+  "generated_at_display": "December 15, 2026 at 06:50 UTC",
+  "works_count": 486,
   "latest": [
+    {
+      "put_code": 236660111,
+      "title": "Meta-analysis with the glmmTMB R package",
+      "authors": [
+        "Coralie Williams",
+        "Maeve McGillycuddy",
+        "Mollie Brooks",
+        "Benjamin M. Bolker",
+        "Ayumi Mizuno",
+        "Yefeng Yang",
+        "Wolfgang Viechtbauer",
+        "David I. Warton",
+        "Shinichi Nakagawa"
+      ],
+      "authors_display": "Coralie Williams, Maeve McGillycuddy, Mollie Brooks, Benjamin M. Bolker, Ayumi Mizuno, Yefeng Yang, Wolfgang Viechtbauer, David I. Warton, Shinichi Nakagawa",
+      "journal_title": "Research Synthesis Methods",
+      "type": "journal-article",
+      "type_display": "Journal Article",
+      "publication_year": "2026",
+      "publication_month": "12",
+      "publication_day": "14",
+      "publication_date_display": "December 14, 2026",
+      "publication_date_iso": "2026-12-14",
+      "doi": "10.1017/rsm.2026.10128",
+      "doi_url": "https://doi.org/10.1017/rsm.2026.10128",
+      "best_url": "https://doi.org/10.1017/rsm.2026.10128",
+      "source_name": "Crossref",
+      "orcid_work_url": "https://orcid.org/0000-0002-7765-5182/work/236660111"
+    },
     {
       "put_code": 233346069,
       "title": "Declining environmental predictability erodes reproduction in a tropical seabird",
@@ -133,39 +162,42 @@
       "best_url": "https://doi.org/10.1038/s44358-026-00215-4",
       "source_name": "Crossref",
       "orcid_work_url": "https://orcid.org/0000-0002-7765-5182/work/232613104"
-    },
-    {
-      "put_code": 229201385,
-      "title": "No effect of short‐term exposure to ocean acidification on individual‐level variation in behaviour and susceptibility to predation in a Great Barrier Reef damselfish",
-      "authors": [
-        "Dominique G. Roche",
-        "Josefin Sundin",
-        "Ben Speers‐Roesch",
-        "Shinichi Nakagawa",
-        "Timothy D. Clark",
-        "Sandra A. Binning"
-      ],
-      "authors_display": "Dominique G. Roche, Josefin Sundin, Ben Speers‐Roesch, Shinichi Nakagawa, Timothy D. Clark, Sandra A. Binning",
-      "journal_title": "Journal of Animal Ecology",
-      "type": "journal-article",
-      "type_display": "Journal Article",
-      "publication_year": "2026",
-      "publication_month": "11",
-      "publication_day": "00",
-      "publication_date_display": "November 2026",
-      "publication_date_iso": "2026-11-00",
-      "doi": "10.1111/1365-2656.70346",
-      "doi_url": "https://doi.org/10.1111/1365-2656.70346",
-      "best_url": "https://doi.org/10.1111/1365-2656.70346",
-      "source_name": "Crossref",
-      "orcid_work_url": "https://orcid.org/0000-0002-7765-5182/work/229201385"
     }
   ],
   "years": [
     {
       "year": "2026",
-      "count": 46,
+      "count": 47,
       "items": [
+        {
+          "put_code": 236660111,
+          "title": "Meta-analysis with the glmmTMB R package",
+          "authors": [
+            "Coralie Williams",
+            "Maeve McGillycuddy",
+            "Mollie Brooks",
+            "Benjamin M. Bolker",
+            "Ayumi Mizuno",
+            "Yefeng Yang",
+            "Wolfgang Viechtbauer",
+            "David I. Warton",
+            "Shinichi Nakagawa"
+          ],
+          "authors_display": "Coralie Williams, Maeve McGillycuddy, Mollie Brooks, Benjamin M. Bolker, Ayumi Mizuno, Yefeng Yang, Wolfgang Viechtbauer, David I. Warton, Shinichi Nakagawa",
+          "journal_title": "Research Synthesis Methods",
+          "type": "journal-article",
+          "type_display": "Journal Article",
+          "publication_year": "2026",
+          "publication_month": "12",
+          "publication_day": "14",
+          "publication_date_display": "December 14, 2026",
+          "publication_date_iso": "2026-12-14",
+          "doi": "10.1017/rsm.2026.10128",
+          "doi_url": "https://doi.org/10.1017/rsm.2026.10128",
+          "best_url": "https://doi.org/10.1017/rsm.2026.10128",
+          "source_name": "Crossref",
+          "orcid_work_url": "https://orcid.org/0000-0002-7765-5182/work/236660111"
+        },
         {
           "put_code": 233346069,
           "title": "Declining environmental predictability erodes reproduction in a tropical seabird",
@@ -13811,7 +13843,7 @@
   "type_counts": {
     "book": 1,
     "book-chapter": 2,
-    "journal-article": 402,
+    "journal-article": 403,
     "other": 6,
     "preprint": 74
   }
