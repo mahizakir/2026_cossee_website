@@ -6,6 +6,8 @@ pagination_speed: 900
 items:
   - image: "/web_files/IMG_7534.webp"
     alt: "COSSEE lab photo 1"
+  - image: "/web_files/cossee-group-river-valley-view.webp"
+    alt: "COSSEE lab members posing together in front of floor-to-ceiling windows overlooking the river valley and downtown Edmonton, some holding coffee and pizza"
   - image: "/web_files/IMG_0611.webp"
     alt: "COSSEE lab photo 2"
   - image: "/web_files/20260223_120912.jpg"
