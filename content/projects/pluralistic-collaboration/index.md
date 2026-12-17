@@ -24,6 +24,14 @@ contact_form_url = "https://forms.gle/Fy9hfHFB8Fu1r8Rm7"
 contact_form_embed = "https://docs.google.com/forms/d/e/1FAIpQLSeZKC0znv0XLBR20TFv7_GNjNJv87Xbg-wE_5avJF9RC8MPaA/viewform?embedded=true"
 
 [[team]]
+name = "Rosalie Chapple"
+role = "Senior Research Fellow"
+photo = "/web_files/pluralistic-collaboration/rosalie-chapple.webp"
+bio = """Rosalie Chapple is a Senior Research Fellow in the Transdisciplinary School at the University of Technology Sydney. Her research and practice bring together diverse disciplinary, professional, and knowledge traditions to address complex environmental challenges, particularly socially and politically contested conservation issues such as introduced species management. She is particularly interested in reimagining how conservation science and practice can become more effective, inclusive, and equitable through greater engagement with multiple ways of knowing and being, while bridging disciplines through research, education and practice. Her experience spans NGO and university-based research and teaching, together with consultancy work for government agencies and funding organisations on environmental research, policy and management. In 2004, she co-founded the Blue Mountains World Heritage Institute as a bridging organisation linking research, policy and protected area management.
+
+[UTS profile](https://profiles.uts.edu.au/Rosalie.Chapple) · [LinkedIn](https://www.linkedin.com/in/rosaliechapple/)"""
+
+[[team]]
 name = "Laura McLauchlan"
 role = "Sociocultural anthropologist"
 photo = "/web_files/pluralistic-collaboration/laura-mclauchlan.webp"
@@ -37,7 +45,7 @@ bio = """Dawid advises senior executives on initiatives exceeding $200 million, 
 
 [[team]]
 name = "Aleksandra Milenović"
-role = "Graduate student, COSSEE"
+role = "Graduate student"
 photo = "/web_files/pluralistic-collaboration/aleksandra-milenovic.webp"
 bio = """Aleksandra Milenović is a graduate student at the Collaboration for Open Science and Synthesis in Ecology and Evolution (COSSEE). Her graduate work consists of mixed-methods meta-research on the relationship between collaboration and values. She is specifically interested in the definitions, boundary mapping and power of these concepts. She has previous research experience as a research assistant on an empirical literary studies project investigating the representation of child sexual abuse in fiction. Her education background consists of a Master's degree in Media Studies and a Bachelor's degree in Psychology."""
 
